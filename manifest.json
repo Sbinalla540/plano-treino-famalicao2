@@ -1,0 +1,26 @@
+{
+  "name": "Meia Maratona de Famalicão — Plano de Treino",
+  "short_name": "21K Famalicão",
+  "description": "Plano de treino de 12 semanas para a Meia Maratona de Famalicão, com progresso guardado localmente.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF2F1",
+  "theme_color": "#D6402C",
+  "lang": "pt-PT",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
